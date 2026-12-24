@@ -1,169 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sreejith Sureshkumar | 3D Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sreejith Sureshkumar | 3D Portfolio</title>
+<link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="bg-shape shape1"></div>
-  <div class="bg-shape shape2"></div>
-  <div class="bg-shape shape3"></div>
-
-  <header>
-    <h2 class="logo">Sreejith</h2>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
+<header class="topbar">
+  <a class="brand" href="#home">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5z"/><path d="M3 7l9 5 9-5"/><path d="M12 12v10"/></svg>
+    Sreejith
+  </a>
+  <nav aria-label="Main">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a>
+    <a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
   <section id="home" class="hero">
     <div class="hero-text">
-      <p class="tag">Aspiring Tech Professional</p>
-      <h1>Hi, I'm <span>Sreejith Sureshkumar</span></h1>
-      <h3>Full-Stack Developer & UI/UX Enthusiast</h3>
-      <p>
-        I build modern websites, UI/UX designs, and useful web projects using
-        HTML, CSS, JavaScript, Figma, and GitHub.
-      </p>
+      <p class="eyebrow">Aspiring Tech Professional</p>
+      <h1>Hi, I'm Sreejith Sureshkumar</h1>
+      <p class="role">Full-Stack Developer &amp; UI/UX Enthusiast</p>
+      <p class="lede">I build modern websites, UI/UX designs, and useful web projects using HTML, CSS, JavaScript, Figma, and GitHub.</p>
       <div class="hero-buttons">
-        <a href="#projects" class="btn">View Projects</a>
-        <a href="mailto:sreejithsureshkumar7@gmail.com" class="btn secondary">Contact Me</a>
+        <a href="#projects" class="btn-primary">View Projects · திட்டங்களைப் பார்க்கவும்</a>
+        <a href="mailto:sreejithsureshkumar7@gmail.com" class="btn-secondary">Contact Me · தொடர்பு கொள்ளவும்</a>
       </div>
     </div>
-
     <div class="hero-card" id="tiltCard">
-      <div class="avatar">👨‍💻</div>
+      <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
       <h2>SREEJITH</h2>
       <p>Developer • Student • Designer</p>
     </div>
   </section>
 
-  <section id="about">
-    <h2 class="section-title">About Me</h2>
-    <div class="glass-card">
-      <p>
-        I am a student and aspiring tech professional interested in full-stack
-        development, UI/UX design, leadership, and collaboration. I enjoy creating
-        real-world projects and learning new technologies to improve my skills.
-      </p>
-    </div>
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>I am a student and aspiring tech professional interested in full-stack development, UI/UX design, leadership, and collaboration. I enjoy creating real-world projects and learning new technologies to improve my skills.</p>
   </section>
 
-  <section id="projects">
-    <h2 class="section-title">Projects</h2>
-
-    <h3 class="category-title">🎨 UI/UX Projects</h3>
-    <div class="project-grid">
-      <div class="project-card">
-        <h3>Study Planner App UI</h3>
-        <p>Mobile app wireframe and task planning screens designed for students.</p>
-        <span>Figma • Wireframe • Mobile UI</span>
-      </div>
-      <div class="project-card">
-        <h3>E-Commerce App UI Design</h3>
-        <p>Home, product, and cart screens with clean responsive layout.</p>
-        <span>UI Design • Product Page • Cart</span>
-      </div>
-      <div class="project-card">
-        <h3>Personal Portfolio UI</h3>
-        <p>Modern dark theme portfolio with 3D cards and smooth layout.</p>
-        <span>Dark UI • 3D Style • Responsive</span>
-      </div>
-    </div>
-
-    <h3 class="category-title">💻 Web Development Projects</h3>
-    <div class="project-grid">
-      <div class="project-card">
-        <h3>Student Attendance Tracker</h3>
-        <p>Attendance management project with present/absent count system.</p>
-        <span>HTML • CSS • JavaScript</span>
-      </div>
-      <div class="project-card">
-        <h3>Quiz Application</h3>
-        <p>Interactive quiz app with multiple choice questions and score tracking.</p>
-        <span>JavaScript • Score System</span>
-      </div>
-      <div class="project-card">
-        <h3>QR Code Generator</h3>
-        <p>Generate QR codes from text or links with download option.</p>
-        <span>API • QR • Download</span>
-      </div>
-    </div>
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <h3 class="category">UI/UX Projects</h3>
+    <ul class="project-list">
+      <li><h4>Study Planner App UI</h4><p>Mobile app wireframe and task planning screens designed for students.</p><span class="meta">Figma • Wireframe • Mobile UI</span></li>
+      <li><h4>E-Commerce App UI Design</h4><p>Home, product, and cart screens with clean responsive layout.</p><span class="meta">UI Design • Product Page • Cart</span></li>
+      <li><h4>Personal Portfolio UI</h4><p>Modern dark theme portfolio with 3D cards and smooth layout.</p><span class="meta">Dark UI • 3D Style • Responsive</span></li>
+    </ul>
+    <h3 class="category">Web Development Projects</h3>
+    <ul class="project-list">
+      <li><h4>Student Attendance Tracker</h4><p>Attendance management project with present/absent count system.</p><span class="meta">HTML • CSS • JavaScript</span></li>
+      <li><h4>Quiz Application</h4><p>Interactive quiz app with multiple choice questions and score tracking.</p><span class="meta">JavaScript • Score System</span></li>
+      <li><h4>QR Code Generator</h4><p>Generate QR codes from text or links with download option.</p><span class="meta">API • QR • Download</span></li>
+    </ul>
   </section>
 
-  <section id="skills">
-    <h2 class="section-title">Skills</h2>
-    <div class="skills">
-      <span>HTML5</span>
-      <span>CSS3</span>
-      <span>JavaScript</span>
-      <span>Responsive Design</span>
-      <span>UI/UX Design</span>
-      <span>Figma</span>
-      <span>GitHub</span>
-      <span>Vercel</span>
-      <span>React Basics</span>
-    </div>
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <ul class="rows">
+      <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive Design</li>
+      <li>UI/UX Design</li><li>Figma</li><li>GitHub</li><li>Vercel</li><li>React Basics</li>
+    </ul>
   </section>
 
-  <section id="extras">
-    <h2 class="section-title">More Details</h2>
-    <div class="info-grid">
-      <div class="glass-card">
-        <h3>Resume</h3>
-        <p>Resume download button can be connected after adding resume PDF.</p>
-        <a class="small-btn" href="#contact">Request Resume</a>
-      </div>
-      <div class="glass-card">
-        <h3>Certificates</h3>
-        <p>Web development, UI/UX, internship, and course certificates can be listed here.</p>
-      </div>
-      <div class="glass-card">
-        <h3>Internship</h3>
-        <p>Open to internship opportunities in web development and UI/UX design.</p>
-      </div>
-      <div class="glass-card">
-        <h3>Achievements</h3>
-        <p>College projects, assignments, teamwork, and learning milestones.</p>
-      </div>
-    </div>
+  <section id="extras" class="section">
+    <h2>More Details</h2>
+    <ul class="project-list">
+      <li><h4>Resume</h4><p>Resume download button can be connected after adding resume PDF.</p>
+        <a class="btn-secondary small" href="#contact">Request Resume</a></li>
+      <li><h4>Certificates</h4><p>Web development, UI/UX, internship, and course certificates can be listed here.</p></li>
+      <li><h4>Internship</h4><p>Open to internship opportunities in web development and UI/UX design.</p></li>
+      <li><h4>Achievements</h4><p>College projects, assignments, teamwork, and learning milestones.</p></li>
+    </ul>
   </section>
 
-  <section id="contact">
-    <h2 class="section-title">Contact Me</h2>
-    <div class="contact-wrapper">
-      <div class="glass-card contact-card">
+  <section id="contact" class="section">
+    <h2>Contact Me · தொடர்பு கொள்ளவும்</h2>
+    <div class="contact-grid">
+      <div class="panel">
         <h3>Get in Touch</h3>
-        <p>Email: <a href="mailto:sreejithsureshkumar7@gmail.com">sreejithsureshkumar7@gmail.com</a></p>
-        <p>GitHub: <a href="https://github.com/sreejithsureshkumar7-sketch" target="_blank">sreejithsureshkumar7-sketch</a></p>
-        <p>LinkedIn: <a href="https://www.linkedin.com/in/sreejith-sureshkumar-920667405?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">Sreejith Sureshkumar</a></p>
-
-        <div class="contact-buttons">
-          <a href="mailto:sreejithsureshkumar7@gmail.com" class="small-btn">Email Me</a>
-          <a href="https://github.com/sreejithsureshkumar7-sketch" target="_blank" class="small-btn">GitHub</a>
-          <a href="https://www.linkedin.com/in/sreejith-sureshkumar-920667405?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="small-btn">LinkedIn</a>
+        <ul class="rows plain">
+          <li><span>Email</span><a href="mailto:sreejithsureshkumar7@gmail.com">sreejithsureshkumar7@gmail.com</a></li>
+          <li><span>GitHub</span><a href="https://github.com/sreejithsureshkumar7-sketch" target="_blank" rel="noopener">sreejithsureshkumar7-sketch</a></li>
+          <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/sreejith-sureshkumar-920667405?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener">Sreejith Sureshkumar</a></li>
+        </ul>
+        <div class="hero-buttons">
+          <a href="mailto:sreejithsureshkumar7@gmail.com" class="btn-secondary small">Email Me</a>
+          <a href="https://github.com/sreejithsureshkumar7-sketch" target="_blank" rel="noopener" class="btn-secondary small">GitHub</a>
+          <a href="https://www.linkedin.com/in/sreejith-sureshkumar-920667405?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener" class="btn-secondary small">LinkedIn</a>
         </div>
       </div>
-
-      <form class="contact-form" onsubmit="sendMessage(event)">
+      <form class="panel contact-form" onsubmit="sendMessage(event)">
+        <label for="name">Your Name</label>
         <input type="text" id="name" placeholder="Your Name" required />
+        <label for="senderEmail">Your Email</label>
         <input type="email" id="senderEmail" placeholder="Your Email" required />
+        <label for="message">Your Message</label>
         <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
-        <button type="submit">Send Message</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <button type="submit" class="btn-primary full">Send Message · செய்தி அனுப்பவும்</button>
       </form>
     </div>
   </section>
-
-  <footer>
-    <p>© 2026 Sreejith Sureshkumar | 3D Animated Portfolio</p>
-  </footer>
-
-  <script src="script.js"></script>
+</main>
+<footer><p>© 2026 Sreejith Sureshkumar | 3D Animated Portfolio</p></footer>
+<script src="script.js"></script>
 </body>
 </html>
